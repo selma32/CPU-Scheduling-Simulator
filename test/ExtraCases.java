@@ -32,8 +32,15 @@ public class ExtraCases {
         boolean ok = true;
 
         // Exact-quantum edge case, Q=3 CS=0: both finish inside Tier 1 -> P1 3, P2 6; nothing is demoted.
-        ok &= TestRunner.check("Edge: burst == Q (ACS)", new ACS(), caseExactQuantum(), 3, 0, new int[]{3, 6}, false);
-
+        ok &= TestRunner.check(
+            "Edge: burst == Q (ACS)",
+            new ACS(),
+            caseExactQuantum(),
+            3,
+            0,
+            new int[]{3, 6},
+            false
+        );
         // Case 5, Q=3 CS=0 by hand: P1 0-3, P2 3-5, idle 5-12, P3 12-15 (demoted), P4 15-18 (demoted),
         // Tier 2 at t=18: P4 prio 2 beats P3 prio 3 -> P4 18-21, P3 21-22.
         SimulationResult r = new ACS().run(case5(), 3, 0);
