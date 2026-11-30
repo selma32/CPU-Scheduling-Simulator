@@ -1,6 +1,6 @@
 import java.util.*;
 
-/** OWNER: Member 5. Shared helper used by TestCase1 / TestCase2 / ExtraCases. */
+/**  Shared helper used by TestCase1 / TestCase2 / ExtraCases. */
 public class TestRunner {
 
     /** Runs one scheduler, prints the full output and compares finish times. Returns true if all match. */
