@@ -1,6 +1,5 @@
 import java.util.*;
 
-/** OWNER: Member 5. Our own test cases (beyond the two in the assignment) used in the experiments. */
 public class ExtraCases {
 
     /** Test Case 3: 6 processes, mixed short (interactive) and long (batch) jobs, staggered arrivals. */
