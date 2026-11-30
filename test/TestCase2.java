@@ -1,6 +1,6 @@
 import java.util.*;
 
-/** OWNER: Member 5 - Test Case 2 from the assignment PDF. Q = 3, CS = 1. */
+/** - Test Case 2 from the assignment PDF. Q = 3, CS = 1. */
 public class TestCase2 {
     public static final int Q = 3, CS = 1;
 
