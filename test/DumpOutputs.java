@@ -1,7 +1,7 @@
 import java.io.*;
 import java.util.*;
 
-/** OWNER: Member 5. Saves the full simulator output of every test case to report/outputs/*.txt (used in the report). */
+/**  Saves the full simulator output of every test case to report/outputs/*.txt (used in the report). */
 public class DumpOutputs {
     public static void main(String[] args) throws Exception {
         Object[][] runs = {
