@@ -2,7 +2,7 @@
 
 ## Desktop application
 
-The project includes a Swing desktop interface that runs the existing Preemptive SJF and ACS schedulers and displays their timelines, per-step queue states, and process metrics.
+The project includes a javafx desktop interface that runs the existing Preemptive SJF and ACS schedulers and displays their timelines, per-step queue states, and process metrics.
 
 From the project root, compile and launch it with a JDK:
 
